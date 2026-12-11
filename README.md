@@ -1,59 +1,77 @@
-# 💫 About Me:
-Machine Learning & Deep Learning Engineer with a strong Computer Engineering foundation, specializing in Generative AI, Agentic AI, and production LLM systems. I design and build end-to-end AI solutions — from fine-tuning LLMs and SLMs using LoRA/QLoRA, RLHF, and DPO, to architecting multi-agent systems with LangGraph and MCP. Deep hands-on experience in RAG pipelines (hybrid retrieval, reranking, RAGAS evaluation), Context Engineering, and Vision-Language Models built on Vision Transformers and Variational Autoencoders. Comfortable across the full MLOps lifecycle — experiment tracking, cloud deployment (AWS, Azure, GCP), containerization, and production monitoring.
+<!-- Shubham Haraniya · GitHub profile README
+     Style: light bento (Urbanist · ink #121214 · lime #D7F26B · lavender #6C5CE7)
+     Section headers swap between light and dark versions to match the visitor's GitHub theme. -->
 
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Hi, I'm Shubham Haraniya. I build AI systems, measure them, and ship them. M.Tech AI at IIT Jodhpur, GATE DA AIR 121. Works across LLMs, RAG, agents, fine-tuning, computer vision and MLOps, as an AI Engineer, ML Engineer, Data Scientist and Forward Deployed Engineer." />
+</p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/spidey18.py?igsh=bDN6OTdzNGxjMjU0) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shubham-haraniya/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:spharaniya18@gmail.com) 
+<p align="center">
+  <a href="https://shubhamharaniya.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-121214?style=for-the-badge&logo=googlechrome&logoColor=D7F26B" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/shubham-haraniya/"><img src="https://img.shields.io/badge/LinkedIn-121214?style=for-the-badge&logo=linkedin&logoColor=D7F26B" alt="LinkedIn" /></a>
+  <a href="mailto:spharaniya18@gmail.com"><img src="https://img.shields.io/badge/Email-121214?style=for-the-badge&logo=gmail&logoColor=D7F26B" alt="Email" /></a>
+  <a href="https://www.instagram.com/spidey18.py/"><img src="https://img.shields.io/badge/Instagram-121214?style=for-the-badge&logo=instagram&logoColor=D7F26B" alt="Instagram" /></a>
+  <img src="https://komarev.com/ghpvc/?username=ShubhamHaraniya&label=Profile%20views&color=6C5CE7&style=for-the-badge" alt="Profile views" />
+</p>
 
+<br/>
 
-# 💻 Tech Stack:
+<!-- 01 · WHAT I DO -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h01-dark.svg" />
+  <img src="assets/h01-light.svg" width="100%" alt="01 · What I do" />
+</picture>
 
-### 🧠 AI / ML / DL
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![nVIDIA CUDA](https://img.shields.io/badge/cuda-000000.svg?style=for-the-badge&logo=nVIDIA&logoColor=green)
+<img src="assets/roles.svg" width="100%" alt="AI Engineer (LangGraph, MCP, hybrid RAG, reranking, NeMo Guardrails) · ML Engineer (PyTorch, LoRA/QLoRA, DPO, Hugging Face, vLLM) · Data Scientist (scikit-learn, Pandas, W&B, MLflow, statistics) · Forward Deployed Engineer (FastAPI, Docker, Next.js, AWS, PostgreSQL)" />
 
-### 🤖 Generative AI & Agentic AI
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![CrewAI](https://img.shields.io/badge/CrewAI-%23FF0000.svg?style=for-the-badge&logoColor=white)
-![AutoGen](https://img.shields.io/badge/AutoGen-0078D4?style=for-the-badge&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-blueviolet?style=for-the-badge)
-![MLflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue)
+<br/><br/>
 
-### ☁️ Cloud & DevOps
-![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Modal](https://img.shields.io/badge/Modal-000000?style=for-the-badge&logoColor=white)
+<!-- 02 · SELECTED WORK -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h02-dark.svg" />
+  <img src="assets/h02-light.svg" width="100%" alt="02 · Selected work" />
+</picture>
 
-### 🗄️ Databases & Search
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![Elasticsearch](https://img.shields.io/badge/elasticsearch-%230377CC.svg?style=for-the-badge&logo=elasticsearch&logoColor=white)
+<p align="center">
+  <a href="https://github.com/ShubhamHaraniya/MIndNest-AI"><img src="assets/project-mindnest.svg" width="100%" alt="MindNest AI: multilingual multi-agent RAG study platform with hybrid retrieval, LangGraph agents, an MCP calendar server and row-level security." /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/ShubhamHaraniya/crop-disease-advisor"><img src="assets/project-crop.svg" width="49%" alt="Crop Disease Advisor: leaf-disease diagnosis with EfficientNet-B4 plus a QLoRA-tuned Qwen2.5-3B treatment advisor" /></a>
+  <a href="https://github.com/ShubhamHaraniya/deepfake-detection"><img src="assets/project-deepfake.svg" width="49%" alt="Deepfake Detection: dual-stream spatial and frequency detector with GradCAM" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/ShubhamHaraniya/Multimodal-Price-Estimator"><img src="assets/project-price.svg" width="49%" alt="Multimodal Price Estimator: SigLIP and CoCa ensemble for the Amazon ML Challenge 2025" /></a>
+  <a href="https://github.com/ShubhamHaraniya/Persona-Modeling"><img src="assets/project-persona.svg" width="49%" alt="Persona Modeling: Qwen 2.5 7B fine-tuned with QLoRA to speak as Sherlock Holmes" /></a>
+</p>
 
-### 📊 Data & Visualization
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=white)
-![Power BI](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+<p align="center"><sub>Live demo: <a href="https://crop-disease-advisor.onrender.com/">Crop Disease Advisor</a> · More case studies on my <a href="https://shubhamharaniya.github.io/Portfolio/">portfolio</a></sub></p>
 
-### 🛠️ Tools & Platforms
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
-![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white)
+<br/>
 
+<!-- 03 · TRACK RECORD -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h03-dark.svg" />
+  <img src="assets/h03-light.svg" width="100%" alt="03 · Track record" />
+</picture>
+
+<img src="assets/record.svg" width="100%" alt="GATE Data Science and AI 2025: AIR 121. Amazon ML Challenge 2025: top 1% of 82,000+ teams. Flipkart GRiD 8.0: National Semi-Finalist, top 1% of 1.6L+ students. M.Tech AI at IIT Jodhpur, B.E. Computer Engineering at LDCE. Data Scientist Intern at IntelKit Solutions. Oracle Agentic AI Foundations Associate and OCI AI Foundations Associate." />
+
+<br/><br/>
+
+<!-- 04 · STACK -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h04-dark.svg" />
+  <img src="assets/h04-light.svg" width="100%" alt="04 · Stack" />
+</picture>
+
+<img src="assets/stack.svg" width="100%" alt="Stack: Python, SQL · PyTorch, TensorFlow, Keras, scikit-learn, Hugging Face, CUDA · LoRA/QLoRA, PEFT, TRL, DPO, RLHF, quantization, vLLM, Ollama · LangChain, LangGraph, MCP, CrewAI, AutoGen, n8n, pgvector · RAGAS, DeepEval, NeMo Guardrails, LangSmith, AgentOps · FastAPI, Docker, MLflow, W&B, Modal, AWS, Azure, GCP · PostgreSQL, MongoDB, MySQL, SQLite, Elasticsearch, Pandas, NumPy, Plotly, Power BI · Streamlit, Next.js, Selenium, Git, PowerShell" />
+
+<br/><br/>
+
+<a href="mailto:spharaniya18@gmail.com"><img src="assets/footer.svg" width="100%" alt="Open to AI/ML Engineer, Data Scientist and Forward Deployed Engineer roles, in India or remote. spharaniya18@gmail.com. Measured, not assumed." /></a>
+
+<p align="center">
+  <a href="https://shubhamharaniya.github.io/Portfolio/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/shubham-haraniya/">LinkedIn</a> ·
+  <a href="mailto:spharaniya18@gmail.com">Email</a>
+</p>
